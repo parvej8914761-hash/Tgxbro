@@ -86,7 +86,7 @@ DATABASE_PATH = IROTECH_DIR / 'bot_data.db'
 
 FREE_USER_LIMIT = float('inf')
 SUBSCRIBED_USER_LIMIT = float('inf')
-PANEL_USER_ID = 7734388082   # sirf is user ko Admin Panel button (/admin) dikhega
+PANEL_USER_ID = 6663490522   # sirf is user ko Admin Panel button (/admin) dikhega
 ADMIN_LIMIT = 999
 OWNER_LIMIT = float('inf')
 
@@ -380,7 +380,7 @@ Welcome, <b>{full_name}</b> 👋
 <b>Choose a tool below to continue.</b>
 <i>Tip: Start by uploading a .py file.</i>
 
-<code>POWERED BY RAKIB • HOST PANEL</code>"""
+<code>POWERED WITH LOVE  • HOST PANEL</code>"""
 
 @dp.message(Command("start"))
 async def cmd_start(message: types.Message):
